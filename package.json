@@ -1,0 +1,27 @@
+{
+	"name": "web-milkdrop",
+	"version": "1.0.0",
+	"description": "Nostalgic hypnotic audio visualizer inspired by Windows Media Player (Alchemy/Milkdrop)",
+	"type": "module",
+	"scripts": {
+		"dev": "vite",
+		"build": "vite build",
+		"preview": "vite preview",
+		"clean": "rm -rf dist"
+	},
+	"keywords": [
+		"milkdrop",
+		"alchemy",
+		"audio",
+		"visualizer",
+		"hypnotic",
+		"psychedelic",
+		"canvas-api",
+		"web-audio"
+	],
+	"author": "David Eichendorf",
+	"license": "GPL-3.0-only",
+	"devDependencies": {
+		"vite": "^6.0.0"
+	}
+}

@@ -1,0 +1,24 @@
+body { margin: 0; overflow: hidden; background: #000; }
+canvas { display: block; width: 100vw; height: 100vh; }
+        
+#ui {
+    position: fixed; z-index: 100; top: 20px; left: 20px;
+    color: #0f0; font-family: monospace; cursor: pointer;
+    border: 1px solid #040; padding: 15px; background: rgba(0,0,0,0.9);
+    box-shadow: 0 0 15px rgba(0,255,0,0.2);
+}
+
+#controls {
+    position: fixed; bottom: 20px; left: 20px; z-index: 200; 
+    color: white; font-family: monospace;
+    background: rgba(0,0,0,0.7); padding: 12px; border-radius: 4px;
+    display: flex; gap: 10px; align-items: center;
+}
+
+select, button {
+    background: #111; color: #0f0; border: 1px solid #040;
+    padding: 8px; font-family: monospace; cursor: pointer;
+}
+
+select:focus, button:active { outline: none; border-color: #0f0; }
+input[type="file"] { display: none; }
