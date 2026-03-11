@@ -9,6 +9,3 @@ The core purpose of this project is pure nostalgia. I wanted to bring back those
 * Modular Effect Engine: A unified API that allows for easy creation and layering of new visualizers.
 * Legacy Presets: Faithful recreations of classic Windows Media Player Alchemy and Battery style effects.
 * AI-Enhanced Visuals: Includes experimental effects co-authored with Gemini, pushing the boundaries of what procedural canvas art can look like.
-
-## Technical Architecture
-The project is built on a custom Effect API. Every visualizer follows a standard interface:
